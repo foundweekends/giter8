@@ -1,6 +1,6 @@
 addSbtPlugin("org.scalameta" % "sbt-scalafmt" % "2.6.2")
 addSbtPlugin("com.eed3si9n" % "sbt-buildinfo" % "0.13.2")
 addSbtPlugin("org.foundweekends.conscript" % "sbt-conscript" % "0.5.9")
-addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.3.2")
+addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.4.0")
 libraryDependencies += "org.scala-sbt" %% "scripted-plugin" % sbtVersion.value
 libraryDependencies += "org.foundweekends" %% "pamflet-library" % "0.13.0"
